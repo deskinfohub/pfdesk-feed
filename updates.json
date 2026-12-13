@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "id": "epfo_2026_12",
+      "category": "EPFO",
+      "kind": "CIRCULAR",
+      "title": "EPFO Operational & Claim Processing Reference",
+      "summary": "Consolidated reference on UAN profile/joint declaration verification, EDLI & EPS'95 claim checkpoints.",
+      "date": "Dec 2026",
+      "sourceUrl": "https://www.epfindia.gov.in"
+    },
+    {
+      "id": "govt_2026_12",
+      "category": "GOVT_EMPLOYEE",
+      "kind": "NEWS",
+      "title": "Central & State Government Staff Service & Allowance Brief",
+      "summary": "Summary of recent DA/allowance orders, leave/LTC instructions, and administrative circulars.",
+      "date": "Dec 2026",
+      "sourceUrl": "https://dopt.gov.in"
+    }
+  ]
+}
